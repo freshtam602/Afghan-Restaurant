@@ -4,38 +4,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Taste of Afghanistan | Berlin</title>
+
+    <meta name="description" content="Discover the rich flavors of traditional Afghan cuisine.">
+    <title>Taste of Afghanistan | Premium Restaurant</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header>
-        <h1>Taste of Afghanistan</h1>
-        <p>Authentic Afghan Food in Berlin</p>
-    </header>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">✦</span>
+            Taste of Afghanistan
+        </a>
 
-    
-<!-- Navigation -->
-<nav class="navbar">
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation" aria-expanded="false">
+            ☰
+        </button>
 
-    <a href="#home" class="logo">Taste of Afghanistan</a>
-
-    <button class="menu-toggle" id="menu-toggle">
-        ☰
-    </button>
-
-    <div class="nav-links" id="nav-links">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#menu">Our Menu</a>
-        <a href="#testimonials">Reviews</a>
-        <a href="#contact">Contact</a>
-    </div>
-
-</nav>
-
+        <div class="nav-links" id="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#testimonials">Reviews</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
 
     <main>
 
@@ -44,158 +41,303 @@
             <div class="hero-content">
 
                 <p class="hero-subtitle">
-                    WELCOME TO OUR RESTAURANT
+                    ✦ A JOURNEY THROUGH AFGHAN FLAVORS ✦
                 </p>
 
-                <h2>
-                    Discover the Taste of
-                    <span>Afghanistan</span>
-                </h2>
+                <h1>
+                    Discover the
+                    <span>Magic</span>
+                    of Afghan Cuisine
+                </h1>
 
                 <p class="hero-description">
-                    Experience the rich flavors of traditional
-                    Afghan food, prepared with love and fresh
-                    ingredients.
+                    From the heart of Afghanistan to your table.
+                    Experience traditional flavors, rich spices
+                    and unforgettable hospitality.
                 </p>
 
-                <a href="#menu" class="hero-button">
-                    Explore Our Menu
-                </a>
+                <div class="hero-buttons">
+                    <a href="#menu" class="hero-button">
+                        Explore Our Menu
+                    </a>
+
+                    <a href="#about" class="secondary-button">
+                        Discover Our Story
+                    </a>
+                </div>
+
+                <div class="hero-features">
+                    <div>
+                        <strong>100%</strong>
+                        <span>Traditional Taste</span>
+                    </div>
+
+                    <div>
+                        <strong>Fresh</strong>
+                        <span>Quality Ingredients</span>
+                    </div>
+
+                    <div>
+                        <strong>Afghan</strong>
+                        <span>Warm Hospitality</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="hero-glow"></div>
+
+                <div class="hero-image-card">
+                    <img src="images/kabuli.jpg"
+                         alt="Traditional Afghan Kabuli Pulao">
+
+                    <div class="image-caption">
+                        <span>OUR SIGNATURE DISH</span>
+                        <h3>Authentic Kabuli Pulao</h3>
+                    </div>
+                </div>
+
+                <div class="floating-card floating-top">
+                    <span>✦</span>
+                    <div>
+                        <strong>Rich Flavors</strong>
+                        <small>Traditional Afghan Cuisine</small>
+                    </div>
+                </div>
+
+                <div class="floating-card floating-bottom">
+                    <span>★</span>
+                    <div>
+                        <strong>Made with Love</strong>
+                        <small>A Taste of Tradition</small>
+                    </div>
+                </div>
 
             </div>
         </section>
 
         <!-- About Section -->
-        <section id="about" class="about">
-            <h2>About Us</h2>
+        <section id="about" class="about section-block">
+
+            <p class="section-subtitle">OUR STORY</p>
+
+            <h2>A Taste of Afghan Tradition</h2>
 
             <p>
-                We are an Afghan restaurant located in Berlin,
-                Germany. We serve fresh and traditional Afghan
-                meals with authentic flavors and warm hospitality.
+                Afghan cuisine is a beautiful blend of flavors,
+                culture and tradition. Discover the warmth of
+                Afghan hospitality through our traditional dishes.
             </p>
+
+            <a href="#menu" class="text-link">
+                Explore Our Specialties →
+            </a>
+
         </section>
 
         <!-- Menu Section -->
-        <section id="menu">
+        <section id="menu" class="menu-section section-block">
+
+            <p class="section-subtitle">MADE WITH TRADITION</p>
+
             <h2>Our Special Menu</h2>
+
+            <p class="section-description">
+                Discover some of the most loved dishes
+                from Afghanistan.
+            </p>
 
             <div class="menu-container">
 
-                <div class="menu-card">
-                    <img src="images/kabuli.jpg" alt="Kabuli Pulao">
-                    <h3>Kabuli Pulao</h3>
-                    <p>Traditional Afghan rice with carrots and raisins.</p>
-                    <span>€12</span>
-                </div>
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="images/kabuli.jpg"
+                             alt="Kabuli Pulao">
+                        <span class="dish-label">SIGNATURE</span>
+                    </div>
 
-                <div class="menu-card">
-                    <img src="images/mantu.jpg" alt="Afghan Mantu">
-                    <h3>Mantu</h3>
-                    <p>Delicious Afghan steamed dumplings.</p>
-                    <span>€10</span>
-                </div>
+                    <div class="menu-details">
+                        <h3>Kabuli Pulao</h3>
+                        <p>
+                            Traditional Afghan rice with carrots,
+                            raisins and aromatic spices.
+                        </p>
+                        <span class="price">€12</span>
+                    </div>
+                </article>
 
-                <div class="menu-card">
-                    <img src="images/ashak.jpg" alt="Afghan Ashak">
-                    <h3>Ashak</h3>
-                    <p>Traditional Afghan dumplings with sauce.</p>
-                    <span>€9</span>
-                </div>
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="images/mantu.jpg"
+                             alt="Afghan Mantu">
+                    </div>
+
+                    <div class="menu-details">
+                        <h3>Afghan Mantu</h3>
+                        <p>
+                            Delicious steamed dumplings
+                            served with a flavorful sauce.
+                        </p>
+                        <span class="price">€10</span>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="images/ashak.jpg"
+                             alt="Afghan Ashak">
+                    </div>
+
+                    <div class="menu-details">
+                        <h3>Afghan Ashak</h3>
+                        <p>
+                            Traditional dumplings filled with
+                            herbs and served with sauce.
+                        </p>
+                        <span class="price">€9</span>
+                    </div>
+                </article>
 
             </div>
         </section>
 
-<!-- Testimonials Section -->
-<section id="testimonials" class="testimonials">
+        <!-- Experience Section -->
+        <section class="experience-section">
 
-    <h2>What Our Customers Say</h2>
+            <div class="experience-content">
+                <p class="section-subtitle">MORE THAN JUST FOOD</p>
 
-    <p class="testimonial-intro">
-        We are happy to share the experiences of our guests.
-    </p>
+                <h2>
+                    Every Dish Tells
+                    <span>A Story</span>
+                </h2>
 
-    <div class="testimonial-container">
+                <p>
+                    Celebrate the beauty of Afghan culture,
+                    one delicious meal at a time.
+                </p>
 
-        <div class="testimonial-card">
-            <div class="stars">★★★★★</div>
-            <p>
-                "Amazing Afghan food! The Kabuli Pulao was delicious."
+                <a href="#menu" class="hero-button">
+                    Taste the Tradition
+                </a>
+            </div>
+
+            <div class="experience-images">
+                <img src="images/mantu.jpg" alt="Afghan Mantu">
+                <img src="images/ashak.jpg" alt="Afghan Ashak">
+            </div>
+
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials section-block">
+
+            <p class="section-subtitle">GUEST EXPERIENCES</p>
+
+            <h2>Words About Our Food</h2>
+
+            <p class="section-description">
+                Sample testimonials for this demonstration website.
             </p>
-            <h3>Sarah M.</h3>
-        </div>
 
-        <div class="testimonial-card">
-            <div class="stars">★★★★★</div>
-            <p>
-                "Fresh food, friendly service and a lovely atmosphere."
+            <div class="testimonial-container">
+
+                <article class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "Amazing Afghan food!
+                        The Kabuli Pulao was delicious."
+                    </p>
+                    <h3>Sample Guest 01</h3>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "Fresh food, friendly service
+                        and a lovely atmosphere."
+                    </p>
+                    <h3>Sample Guest 02</h3>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "The Mantu tasted wonderful.
+                        I will visit again!"
+                    </p>
+                    <h3>Sample Guest 03</h3>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-block">
+
+            <p class="section-subtitle">GET IN TOUCH</p>
+
+            <h2>We Would Love to Hear From You</h2>
+
+            <p class="contact-intro">
+                This is a demonstration website.
+                Contact details below are sample information.
             </p>
-            <h3>David K.</h3>
-        </div>
 
-        <div class="testimonial-card">
-            <div class="stars">★★★★★</div>
-            <p>
-                "The Mantu tasted wonderful. I will visit again!"
-            </p>
-            <h3>Anna L.</h3>
-        </div>
+            <div class="contact-info">
 
-    </div>
+                <div class="contact-card">
+                    <span>⌖</span>
+                    <h3>Location</h3>
+                    <p>Berlin, Germany</p>
+                </div>
 
-</section>
+                <div class="contact-card">
+                    <span>✉</span>
+                    <h3>Email</h3>
+                    <p>info@example.com</p>
+                </div>
 
-       
-<!-- Contact Section -->
-<section id="contact" class="contact-section">
+                <div class="contact-card">
+                    <span>◷</span>
+                    <h3>Opening Hours</h3>
+                    <p>Monday - Sunday</p>
+                    <p>12:00 PM - 10:00 PM</p>
+                </div>
 
-    <h2>Contact Us</h2>
+            </div>
 
-    <p class="contact-intro">
-        We would love to hear from you!
-        Visit us or get in touch with our team.
-    </p>
+            <a class="contact-button" href="mailto:info@example.com">
+                Send Us an Email
+            </a>
 
-    <div class="contact-info">
+            <a class="whatsapp-button"
+               href="https://wa.me/491234567890"
+               target="_blank"
+               rel="noopener">
+                Chat on WhatsApp
+            </a>
 
-        <div class="contact-card">
-            <h3>Our Location</h3>
-            <p>Berlin, Germany</p>
-        </div>
-
-        <div class="contact-card">
-            <h3>Email Address</h3>
-            <p>info@example.com</p>
-        </div>
-
-        <div class="contact-card">
-            <h3>Opening Hours</h3>
-            <p>Monday - Sunday</p>
-            <p>12:00 PM - 10:00 PM</p>
-        </div>
-
-    </div>
-
-    <a class="contact-button" href="mailto:info@example.com">
-        Send Us an Email
-    </a>
-
-<a class="whatsapp-button"
-   href="https://wa.me/491234567890"
-   target="_blank"
-   rel="noopener">
-    Chat on WhatsApp
-</a>
-
-</section>
-
+        </section>
 
     </main>
 
     <!-- Footer -->
     <footer>
+        <a href="#home" class="footer-logo">
+            Taste of Afghanistan
+        </a>
+
+        <p>
+            A demonstration website created for a web design portfolio.
+        </p>
+
         <p>© 2026 Taste of Afghanistan. All Rights Reserved.</p>
     </footer>
-<script src="script.js"></script>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
