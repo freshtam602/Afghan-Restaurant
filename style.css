@@ -1087,3 +1087,155 @@ footer p {
         animation: none;
     }
 }
+/* Booking Section */
+.booking-section {
+    text-align: center;
+    padding: 90px 20px;
+    margin: 50px auto;
+    background: linear-gradient(135deg, #073d2d, #126047);
+    border-radius: 25px;
+    color: #fff;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.2);
+}
+
+.booking-section h2 {
+    color: #f4d28a;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.booking-section > p:not(.section-subtitle) {
+    color: #eee;
+    margin-bottom: 30px;
+}
+
+.booking-button {
+    display: inline-block;
+    padding: 16px 32px;
+    background: linear-gradient(135deg, #e6bd70, #f8dfaa);
+    color: #173d2e;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    box-shadow: 0 8px 0 #a77d3e, 0 15px 25px rgba(0,0,0,.25);
+    transition: all .3s ease;
+}
+
+.booking-button:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 0 #a77d3e, 0 22px 30px rgba(0,0,0,.3);
+}
+
+@media (max-width: 600px) {
+    .booking-section h2 {
+        font-size: 27px;
+    }
+}
+/* Booking Form Design */
+
+.booking-form {
+    max-width: 650px;
+    margin: 40px auto 0;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 22px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    text-align: left;
+    backdrop-filter: blur(12px);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    color: #f4d28a;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    background: #fff;
+    color: #173d2e;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #e6bd70;
+    box-shadow: 0 0 0 3px rgba(230, 189, 112, 0.2);
+}
+
+.booking-form .booking-button {
+    grid-column: 1 / -1;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#booking-message {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .booking-form {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+}
+/* Floating WhatsApp Button */
+
+.floating-whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease;
+    animation: whatsappFloat 3s ease-in-out infinite;
+}
+
+.floating-whatsapp strong {
+    font-size: 25px;
+}
+
+.floating-whatsapp:hover {
+    transform: translateY(-7px) scale(1.05);
+    box-shadow: 0 14px 30px rgba(37, 211, 102, 0.4);
+}
+
+@keyframes whatsappFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+@media (max-width: 600px) {
+    .floating-whatsapp {
+        bottom: 18px;
+        right: 15px;
+        padding: 10px 15px;
+    }
+}

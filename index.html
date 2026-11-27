@@ -273,7 +273,58 @@
 
             </div>
         </section>
+<!-- Booking Section -->
+<section class="booking-section section-block" id="booking">
 
+    <p class="section-subtitle">YOUR TABLE IS WAITING</p>
+    <h2>Reserve Your Table</h2>
+    <p>Book your table and enjoy authentic Afghan cuisine.</p>
+
+    <form class="booking-form" id="booking-form">
+
+        <div class="form-group">
+            <label for="customer-name">Your Name</label>
+            <input type="text" id="customer-name"
+                   placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="customer-phone">Phone Number</label>
+            <input type="tel" id="customer-phone"
+                   placeholder="Enter your phone number" required>
+        </div>
+
+        <div class="form-group">
+            <label for="booking-date">Reservation Date</label>
+            <input type="date" id="booking-date" required>
+        </div>
+
+        <div class="form-group">
+            <label for="booking-time">Reservation Time</label>
+            <input type="time" id="booking-time" required>
+        </div>
+
+        <div class="form-group">
+            <label for="guest-count">Number of Guests</label>
+            <select id="guest-count" required>
+                <option value="">Select guests</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+                <option value="4">4 People</option>
+                <option value="5">5 People</option>
+                <option value="6">6+ People</option>
+            </select>
+        </div>
+
+        <button type="submit" class="booking-button">
+            Send Reservation Request
+        </button>
+
+        <p id="booking-message"></p>
+
+    </form>
+</section>
         <!-- Contact Section -->
         <section id="contact" class="contact-section section-block">
 
@@ -336,7 +387,17 @@
 
         <p>© 2026 Taste of Afghanistan. All Rights Reserved.</p>
     </footer>
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/491234567890"
+   class="floating-whatsapp"
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat with us on WhatsApp">
 
+    <span>WhatsApp</span>
+    <strong>✆</strong>
+
+</a>
     <script src="script.js"></script>
 
 </body>

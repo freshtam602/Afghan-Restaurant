@@ -139,3 +139,32 @@ if (footerYear) {
         `© ${new Date().getFullYear()} Taste of Afghanistan. All Rights Reserved.`;
 
 }
+// 5. WhatsApp Booking Form
+const bookingForm = document.getElementById("booking-form");
+
+if (bookingForm) {
+    bookingForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name = document.getElementById("customer-name").value;
+        const phone = document.getElementById("customer-phone").value;
+        const date = document.getElementById("booking-date").value;
+        const time = document.getElementById("booking-time").value;
+        const guests = document.getElementById("guest-count").value;
+
+        const message =
+            `Hello! I would like to reserve a table.%0A%0A` +
+            `Name: ${encodeURIComponent(name)}%0A` +
+            `Phone: ${encodeURIComponent(phone)}%0A` +
+            `Date: ${encodeURIComponent(date)}%0A` +
+            `Time: ${encodeURIComponent(time)}%0A` +
+            `Guests: ${encodeURIComponent(guests)}`;
+
+        const restaurantWhatsApp = "491234567890";
+
+        const whatsappURL =
+            `https://wa.me/${restaurantWhatsApp}?text=${message}`;
+
+        window.open(whatsappURL, "_blank");
+    });
+}
