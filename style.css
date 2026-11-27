@@ -1012,6 +1012,8 @@ footer p {
         transition-duration: 0.01ms !important;
     }
 
+}
+
 /* Scroll Reveal */
 
 .reveal {
@@ -1024,5 +1026,64 @@ footer p {
     opacity: 1;
     transform: translateY(0);
 }
+/* 3D Premium Food Effects */
 
+.hero-image-card {
+    perspective: 1000px;
+    transform-style: preserve-3d;
+    animation: foodFloat 5s ease-in-out infinite;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.3);
+}
+
+.hero-image-card img {
+    transition: transform 0.7s ease;
+}
+
+.hero-image-card:hover img {
+    transform: scale(1.08) rotateY(-5deg);
+}
+
+.menu-card {
+    transform-style: preserve-3d;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-14px) rotateX(5deg) rotateY(-5deg);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.2);
+}
+
+.menu-image {
+    overflow: hidden;
+}
+
+.menu-image img {
+    transition: transform 0.8s ease;
+}
+
+.menu-card:hover .menu-image img {
+    transform: scale(1.12);
+}
+
+.experience-images img {
+    transition: transform 0.7s ease;
+}
+
+.experience-images img:hover {
+    transform: scale(1.06) rotateY(8deg);
+}
+
+@keyframes foodFloat {
+    0%, 100% {
+        transform: translateY(0) rotateX(0deg);
+    }
+    50% {
+        transform: translateY(-12px) rotateX(2deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-image-card {
+        animation: none;
+    }
 }
